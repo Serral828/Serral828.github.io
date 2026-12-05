@@ -30,4 +30,10 @@ export const friends: Friend[] = [
     avatar:
       "https://mouthbig324-ai.github.io/_astro/graffiti-avatar.DiKG8znJ_Z2nUuKm.webp",
   },
+  {
+    name: "Baimo's Web",
+    url: "https://baimo2.pages.dev/",
+    description: "个人技术、图形学与 3D 作品档案",
+    avatar: "https://baimo2.pages.dev/images/baimo.jpg",
+  },
 ];
